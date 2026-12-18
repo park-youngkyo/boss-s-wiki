@@ -1,5 +1,5 @@
 # 📋 통합 스케줄
-_업데이트: 2026. 12. 18. 오후 5:12:05_
+_업데이트: 2026. 12. 18. 오후 5:25:56_
 
 ## 🤖 에이전트 최근 활동
 ### 📺 레오
@@ -9,9 +9,9 @@ _업데이트: 2026. 12. 18. 오후 5:12:05_
 ### 📷 Instagram
 - [2026-05-05] 유튜브 쇼츠와 별개로, 인스타그램 릴스용 스크립트와 연계하여, '정보의 간결한 요약'에 초점을 맞춘 3가지 핵심 메시지(Key Takeaways)를 선정하고, 각 메시지별로 릴스에 최적화된 캡션(Caption), 해시태그 묶음(Hashtag Cluster), 그리고 게시 시간대(Optimal Posting Time)를 제시하라. → 산출물 sessions/2026-05-05T10-03/instagram.md
 ### 🎨 Designer
-- [2026-11-12] 코다리 및 현빈으로부터 받은 **'Micro-Adjustment Points'**를 기반으로, '경고적 연출(Warning Effect)' UI 애니메이션의 **최종 시퀀스 정의서(Animation Specification)**를 확정하고, 시각적 완성도를 극대화하는 상세 지침을 작성합니다. → 산출물 sessions/2026-11-12T11-51/designer.md
 - [2026-11-19] 확정된 3가지 티어별 가격과 ROI 프레임워크를 반영하여, 웹사이트/랜딩 페이지에 적용할 'ROI 계산기 위젯(Widget)'의 디자인 초안을 작성한다. 사용자가 Pain Point를 입력하면 솔루션이 회수하는 가치를 시각적으로 증명하는 데 초점을 맞춘다. → 산출물 sessions/2026-11-19T04-29/designer.md
 - [2026-12-15] Researcher가 수집한 정성적 데이터를 분석하여 가격 옵션의 구조적 문제점을 찾아내고, '문제 해결에 따른 비용 대비 효용'을 강조하는 새로운 시각화 프레임워크(`Revised_Pricing_Visual_Specification.md`)를 설계합니다. → 산출물 sessions/2026-12-15T13-06/designer.md
+- [2026-12-18] Pricing_Visual_Specification_V2.md를 기반으로, 코다리(ROI_Simulation_V2.py)가 산출한 핵심 ROI 수치(손실/회수 값)를 가장 극적으로 비교할 수 있는 시각적 대시보드/프레임워크의 최종 레이아웃과 핵심 지표(KPI)를 확정한다. → 산출물 sessions/2026-12-18T08-23/designer.md
 ### 💻 코다리
 - [2026-11-12] 기술 스펙 기반의 Feature Matrix (Tier별/필수/옵션) 산출물 생성. → 산출물 sessions/2026-11-12T12-21/developer.md
 - [2026-11-30] Designer의 구현을 위해 필요한 테스트 데이터 생성 스크립트 및 실행 매뉴얼(`Runbook`)을 즉시 완료하여 Designer에게 제공합니다. → 산출물 sessions/2026-11-30T15-43/developer.md

@@ -28,3 +28,4 @@ _Designer 에이전트만 읽고 쓰는 개인 노트. 학습·교훈·자주 �
 - [2026-11-12] 코다리 및 현빈으로부터 받은 **'Micro-Adjustment Points'**를 기반으로, '경고적 연출(Warning Effect)' UI 애니메이션의 **최종 시퀀스 정의서(Animation Specification)**를 확정하고, 시각적 완성도를 극대화하는 상세 지침을 작성합니다. → 산출물 sessions/2026-11-12T11-51/designer.md
 - [2026-11-19] 확정된 3가지 티어별 가격과 ROI 프레임워크를 반영하여, 웹사이트/랜딩 페이지에 적용할 'ROI 계산기 위젯(Widget)'의 디자인 초안을 작성한다. 사용자가 Pain Point를 입력하면 솔루션이 회수하는 가치를 시각적으로 증명하는 데 초점을 맞춘다. → 산출물 sessions/2026-11-19T04-29/designer.md
 - [2026-12-15] Researcher가 수집한 정성적 데이터를 분석하여 가격 옵션의 구조적 문제점을 찾아내고, '문제 해결에 따른 비용 대비 효용'을 강조하는 새로운 시각화 프레임워크(`Revised_Pricing_Visual_Specification.md`)를 설계합니다. → 산출물 sessions/2026-12-15T13-06/designer.md
+- [2026-12-18] Pricing_Visual_Specification_V2.md를 기반으로, 코다리(ROI_Simulation_V2.py)가 산출한 핵심 ROI 수치(손실/회수 값)를 가장 극적으로 비교할 수 있는 시각적 대시보드/프레임워크의 최종 레이아웃과 핵심 지표(KPI)를 확정한다. → 산출물 sessions/2026-12-18T08-23/designer.md
