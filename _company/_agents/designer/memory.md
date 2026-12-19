@@ -29,3 +29,4 @@ _Designer 에이전트만 읽고 쓰는 개인 노트. 학습·교훈·자주 �
 - [2026-11-19] 확정된 3가지 티어별 가격과 ROI 프레임워크를 반영하여, 웹사이트/랜딩 페이지에 적용할 'ROI 계산기 위젯(Widget)'의 디자인 초안을 작성한다. 사용자가 Pain Point를 입력하면 솔루션이 회수하는 가치를 시각적으로 증명하는 데 초점을 맞춘다. → 산출물 sessions/2026-11-19T04-29/designer.md
 - [2026-12-15] Researcher가 수집한 정성적 데이터를 분석하여 가격 옵션의 구조적 문제점을 찾아내고, '문제 해결에 따른 비용 대비 효용'을 강조하는 새로운 시각화 프레임워크(`Revised_Pricing_Visual_Specification.md`)를 설계합니다. → 산출물 sessions/2026-12-15T13-06/designer.md
 - [2026-12-18] Pricing_Visual_Specification_V2.md를 기반으로, 코다리(ROI_Simulation_V2.py)가 산출한 핵심 ROI 수치(손실/회수 값)를 가장 극적으로 비교할 수 있는 시각적 대시보드/프레임워크의 최종 레이아웃과 핵심 지표(KPI)를 확정한다. → 산출물 sessions/2026-12-18T08-23/designer.md
+- [2026-12-19] 현빈이 완성한 최종 카피의 논리적 흐름(`Competitive_Value_Proposition_Map.md`)을 기반으로, 랜딩 페이지 와이어프레임(`Premium_Tier_Conversion_Wireframe.md`)의 시각적 흐름이 이 논리를 완벽하게 반영하도록 디자인 디테일을 조정하라. → 산출물 sessions/2026-12-19T06-16/designer.md
