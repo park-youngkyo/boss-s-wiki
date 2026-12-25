@@ -32,3 +32,4 @@ _Designer 에이전트만 읽고 쓰는 개인 노트. 학습·교훈·자주 �
 - [2026-12-19] 현빈이 완성한 최종 카피의 논리적 흐름(`Competitive_Value_Proposition_Map.md`)을 기반으로, 랜딩 페이지 와이어프레임(`Premium_Tier_Conversion_Wireframe.md`)의 시각적 흐름이 이 논리를 완벽하게 반영하도록 디자인 디테일을 조정하라. → 산출물 sessions/2026-12-19T06-16/designer.md
 - [2026-12-20] 코다리의 비교 매트릭스(재설계 후)를 기반으로, 시각적 흐름이 '놓침의 손실'을 극적으로 부각하는 랜딩 페이지 디자인 디테일 조정에 필요한 초기 레이아웃 컨셉을 준비합니다. → 산출물 sessions/2026-12-20T12-51/designer.md
 - [2026-12-21] 최종 레이아웃 설계 및 통합 (Final Integration) → 산출물 sessions/2026-12-21T05-20/designer.md
+- [2026-12-25] 통합 시각화 가이드라인 최종 정리 → 산출물 sessions/2026-12-25T16-38/designer.md
