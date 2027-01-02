@@ -21,3 +21,4 @@ _Developer 에이전트만 읽고 쓰는 개인 노트. 학습·교훈·자주 �
 - [2026-12-20] 최종 판매 접점의 논리적 흐름을 극대화하기 위해, '가상 ROI 계산 모델'의 출력 구조를 '시간 대비 비용'과 '잠재적 기회 비용'을 통합한 비교 데이터셋으로 재설계하고 산출합니다. → 산출물 sessions/2026-12-20T12-51/developer.md
 - [2026-12-25] 통합 검증을 위한 코드/API 최종 검토 준비 → 산출물 sessions/2026-12-25T16-38/developer.md
 - [2027-01-02] PayPal API 키 및 Secret 환경 설정을 완료하고, `paypal_revenue.py` 스크립트를 성공적으로 실행하여 데이터 파이프라인을 안정화할 것. → 산출물 sessions/2027-01-02T09-42/developer.md
+- [2027-01-02] 확보된 `Raw_PayPal_Revenue_Data.csv`와 `Profitability_Simulation_Report.xlsx`를 기반으로, 최종 가격 권고안에 포함될 수치적 근거(ROI 및 수익성)를 최종적으로 확정하고, 제시할 핵심 수치를 준비한다. → 산출물 sessions/2027-01-02T11-12/developer.md
